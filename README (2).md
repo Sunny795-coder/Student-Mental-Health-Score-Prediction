@@ -1,4 +1,3 @@
-# Data-analytics-
 
 #  Student Mental Health Score Prediction
 
